@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DA Beauty & Elegance</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <h1>DA Beauty</h1>
+            <span>& Elegance</span>
+        </div>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-icons">
+            <button onclick="searchProduct()">🔍</button>
+            <button onclick="openCart()">🛒 <span id="cart-count">0</span></button>
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section id="home" class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+        <source src="uhd_25fps.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+        <div class="hero-content">
+
+            <p class="small-title">WELCOME TO DA BEAUTY</p>
+
+            <h2>
+                Discover Your
+                <span>Natural Beauty</span>
+            </h2>
+
+            <p>
+                Explore our collection of elegant makeup and beauty
+                products designed to make you feel confident and beautiful.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="btn">Shop Now</a>
+                <a href="#categories" class="btn secondary-btn">
+                    Explore Collection
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section id="categories" class="categories section">
+
+        <div class="section-heading">
+            <p>EXPLORE</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <div class="category-image">
+                    <img src="LIPSTICK.jpg" alt="Lipstick">
+                </div>
+                <h3>Lipsticks</h3>
+                <p>Beautiful shades for every occasion</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image">
+                    <img src="foundation.jpg" alt="Foundation">
+                </div>
+                <h3>Foundation</h3>
+                <p>Perfect your natural complexion</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image">
+                    <img src="Eyeshadow.jpg" alt="Eyeshadow">
+                </div>
+                <h3>Eye Makeup</h3>
+                <p>Create stunning eye looks</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image">
+                    <img src="skincare.jpg" alt="Skincare">
+                </div>
+                <h3>Skin care</h3>
+                <p>Care for your beautiful skin</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BEST SELLERS ================= -->
+
+    <section id="products" class="products section">
+
+        <div class="section-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Best Sellers</h2>
+            <span>
+                Discover our most loved beauty products.
+            </span>
+        </div>
+
+
+        <div class="product-container">
+
+
+            <!-- PRODUCT 1 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="badge">BEST SELLER</span>
+
+                    <img
+                        src="matte.jpg"
+                        alt="Luxury Lipstick"
+                    >
+
+                    <button
+                        class="quick-view"
+                        onclick="viewProduct('Luxury Lipstick')">
+                        Quick View
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category-name">LIPS</p>
+
+                    <h3>Luxury Matte Lipstick</h3>
+
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                        <span>(24)</span>
+                    </div>
+
+                    <div class="price">
+                        <span>Rs. 1,499</span>
+                    </div>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Luxury Matte Lipstick', 1499)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="badge new">NEW</span>
+
+                    <img
+                        src="base.jpg"
+                        alt="Foundation"
+                    >
+
+                    <button
+                        class="quick-view"
+                        onclick="viewProduct('Flawless Foundation')">
+                        Quick View
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category-name">FACE</p>
+
+                    <h3>Flawless Foundation</h3>
+
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                        <span>(18)</span>
+                    </div>
+
+                    <div class="price">
+                        <span>Rs. 2,499</span>
+                    </div>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Flawless Foundation', 2499)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="eye.jpg"
+                        alt="Eyeshadow Palette"
+                    >
+
+                    <button
+                        class="quick-view"
+                        onclick="viewProduct('Eyeshadow Palette')">
+                        Quick View
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category-name">EYES</p>
+
+                    <h3>Glam Eyeshadow Palette</h3>
+
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                        <span>(31)</span>
+                    </div>
+
+                    <div class="price">
+                        <span>Rs. 2,199</span>
+                    </div>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Glam Eyeshadow Palette', 2199)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="badge">SALE</span>
+
+                    <img
+                        src="care.jpg"
+                        alt="Skincare Set"
+                    >
+
+                    <button
+                        class="quick-view"
+                        onclick="viewProduct('Beauty Skincare Set')">
+                        Quick View
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category-name">SKINCARE</p>
+
+                    <h3>Beauty Skincare Set</h3>
+
+                    <div class="rating">
+                        ⭐⭐⭐⭐⭐
+                        <span>(42)</span>
+                    </div>
+
+                    <div class="price">
+                        <del>Rs. 3,999</del>
+                        <span>Rs. 2,999</span>
+                    </div>
+
+                    <button
+                        class="add-cart"
+                        onclick="addToCart('Beauty Skincare Set', 2999)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DISCOUNT BANNER ================= -->
+
+    <section class="discount">
+
+        <div class="discount-content">
+
+            <p>SPECIAL OFFER</p>
+
+            <h2>Glow More, Spend Less</h2>
+
+            <p>
+                Get up to <strong>30% OFF</strong> on selected
+                beauty products.
+            </p>
+
+            <a href="#products" class="btn">
+                Shop Sale
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about section">
+
+        <div class="about-content">
+
+            <div class="about-text">
+
+                <p>ABOUT DA BEAUTY</p>
+
+                <h2>Beauty Made With Elegance</h2>
+
+                <p>
+                    At DA Beauty & Elegance, we believe that makeup
+                    should enhance your natural beauty and help you
+                    express your unique personality.
+                </p>
+
+                <p>
+                    Our collection brings together elegant,
+                    high-quality beauty products for your everyday
+                    looks and special occasions.
+                </p>
+
+                <a href="#products" class="btn">
+                    Discover More
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= REVIEWS ================= -->
+
+    <section class="reviews section">
+
+        <div class="section-heading">
+
+            <p>OUR CUSTOMERS</p>
+
+            <h2>What They Say</h2>
+
+        </div>
+
+
+        <div class="review-container">
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Absolutely loved the quality of the products.
+                    Everything arrived beautifully packaged."
+                </p>
+
+                <h4>— Ayesha</h4>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "The lipstick shades are gorgeous and perfect
+                    for everyday makeup."
+                </p>
+
+                <h4>— Zara</h4>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div class="stars">★★★★★</div>
+
+                <p>
+                    "Beautiful collection and excellent shopping
+                    experience."
+                </p>
+
+                <h4>— Hania</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <div>
+
+            <h2>Stay Beautiful</h2>
+
+            <p>
+                Subscribe to receive beauty tips, new arrivals
+                and exclusive offers.
+            </p>
+
+        </div>
+
+        <form onsubmit="subscribe(event)">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact" class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+
+                <h2>DA Beauty</h2>
+
+                <p>
+                    Elegance, confidence and beauty
+                    in every product.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">About Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Customer Care</h3>
+
+                <a href="#">Shipping Information</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQs</a>
+                <a href="#">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Follow Us</h3>
+
+                <div class="social-icons">
+
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">TikTok</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 DA Beauty & Elegance.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
